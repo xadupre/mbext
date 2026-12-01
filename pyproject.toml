@@ -11,15 +11,15 @@ license = "MIT"
 license-files = ["LICENSE"]
 requires-python = ">=3.12,<3.15"
 dependencies = [
-    "ml_dtypes>=0.6.0",
-    "numpy>=2.5.4",
+    "ml_dtypes>=0.7.0",
+    "numpy>=2.5.5",
     "onnx-light>=0.2.7",
     "scipy>=1.18.1",
 ]
 
 [project.optional-dependencies]
 dev = [
-    "accelerate==1.15.0",
+    "accelerate==1.16.0",
     "black==26.10.1",
     # Older supported Transformers releases require Hub <2; latest CI tests Hub 2.2+.
     "huggingface_hub>=2.4.0",
@@ -29,16 +29,16 @@ dev = [
     "onnxruntime-genai<=0.19.0,>=0.19.0",
     "openpyxl==3.1.5",
     "pandas==3.1.1",
-    "peft==0.21.2",
+    "peft==0.22.0",
     "py-cpuinfo==9.0.0",
-    "pyrefly==1.4.1",
+    "pyrefly==1.5.0",
     "pytest==9.2.0",
     "pytest-cov==7.1.0",
     "pytest-subtests==0.15.0",
     "pytest-timeout==2.4.0",
-    "ruff==0.17.4",
+    "ruff==0.17.6",
     "tabulate==0.10.0",
-    "transformers<=5.22.2,>=5.22.2",
+    "transformers<=5.24.0,>=5.24.0",
 ]
 dev-latest-tokenizers = ["tokenizers>=0.23.3,<0.24.0"]
 doc = [
